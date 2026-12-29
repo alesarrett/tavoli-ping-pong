@@ -9,12 +9,23 @@
 const GEOJSON_URL = "tavoli_italia.geojson";
 const COMUNE_FILTRO = "Padova";
 
-// Conteggio dei censimenti raccolti per tavolo (OSM id -> numero di
-// risposte), rigenerato da update_padova_censiti.py leggendo le risposte
-// del Google Form: vedi quello script per i dettagli. E' un aggiornamento
-// "a scatti", non in tempo reale - il conteggio qui e' quello dell'ultima
-// volta che lo script e' stato rilanciato.
-const CENSITI_URL = "padova_censiti.json";
+// Scheda "pubblica" del foglio risposte, pubblicata sul web come CSV: una riga
+// per risposta, con il solo OSM id del tavolo. Il link e' visibile a chiunque:
+// in quella scheda non va aggiunto nient'altro (vedi il form: il foglio
+// risposte contiene anche i contatti di chi compila).
+const CENSITI_URL =
+  "https://docs.google.com/spreadsheets/d/e/2PACX-1vStzA6-q5uMcHJNeCKnMPYrlaafgLzC2oi4TxhT5Q7XgBexzs6LB67ziQud9Df83NRWrJDHWSfD6smb/pub?gid=386494734&single=true&output=csv";
+
+// Conta le risposte per tavolo (OSM id -> numero). Tiene solo le righe fatte di
+// sole cifre, scartando intestazione e risposte senza id.
+function countCensimenti(csv) {
+  const counts = {};
+  for (const line of csv.split("\n")) {
+    const id = line.trim();
+    if (/^\d+$/.test(id)) counts[id] = (counts[id] || 0) + 1;
+  }
+  return counts;
+}
 
 const FORM_BASE_URL =
   "https://docs.google.com/forms/d/e/1FAIpQLSd3jgB6G3wilv4EI26D-Ew3teXNwp2z7gpp9HMWMzhGo9Hwwg/viewform";
@@ -131,12 +142,10 @@ function toPointGeometry(geometry) {
 
 Promise.all([
   fetch(GEOJSON_URL).then((response) => response.json()),
-  // padova_censiti.json potrebbe non esistere ancora al primo giro (prima
-  // che update_padova_censiti.py sia stato rilanciato almeno una volta) -
-  // in quel caso si procede con un conteggio vuoto invece di rompere il
-  // caricamento della mappa.
+  // Se il foglio non risponde, la mappa si carica comunque, senza tick.
   fetch(CENSITI_URL)
-    .then((response) => (response.ok ? response.json() : {}))
+    .then((response) => (response.ok ? response.text() : ""))
+    .then(countCensimenti)
     .catch(() => ({})),
 ])
   .then(([data, censiti]) => {
