@@ -20,6 +20,17 @@ const FORM_BASE_URL =
   "https://docs.google.com/forms/d/e/1FAIpQLSd3jgB6G3wilv4EI26D-Ew3teXNwp2z7gpp9HMWMzhGo9Hwwg/viewform";
 const FORM_ID_ENTRY = "entry.183717027";
 
+// Numero WhatsApp a cui inviare le foto dei tavoli: formato internazionale,
+// solo cifre (es. "39333..."). Finisce pubblico nel sorgente del sito.
+// Finche' e' vuoto il pulsante non compare.
+const WHATSAPP_NUMBER = "";
+
+// wa.me precompila solo il testo: la foto va allegata a mano nella chat.
+function buildWhatsAppUrl(properties) {
+  const text = `Foto del tavolo da ping-pong "${properties.name}" (ID ${properties.id})`;
+  return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
+}
+
 function buildCensimentoFormUrl(osmId) {
   const params = new URLSearchParams({ [FORM_ID_ENTRY]: osmId });
   return `${FORM_BASE_URL}?${params.toString()}`;
@@ -101,6 +112,12 @@ function buildPadovaPopupContent(properties, count) {
   container.appendChild(
     buildPopupLinkButton(buildCensimentoFormUrl(properties.id), "\u{1F4DD}", "Compila il censimento")
   );
+
+  if (WHATSAPP_NUMBER) {
+    container.appendChild(
+      buildPopupLinkButton(buildWhatsAppUrl(properties), "\u{1F4F7}", "Invia una foto su WhatsApp")
+    );
+  }
 
   return container;
 }
