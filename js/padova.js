@@ -1,6 +1,5 @@
 // Pagina dedicata al censimento manutenzione dei tavoli del Comune di
-// Padova (vedi padova.html), pensata per essere condivisa in un gruppo
-// WhatsApp eterogeneo: niente filtri, niente cluster, niente pulsante
+// Padova (vedi padova.html): niente filtri, niente cluster, niente pulsante
 // "segnala tavolo mancante" - solo mappa + un pulsante per tavolo che apre
 // il Google Form del censimento. Riusa lo stesso tavoli_italia.geojson
 // della mappa nazionale (nessuna nuova pipeline), filtrato qui a comune
@@ -68,7 +67,7 @@ const InfoBanner = L.Control.extend({
     const div = L.DomUtil.create("div", "tt-padova-banner");
     div.innerHTML = `
       <h1>\u{1F3D3} Censimento tavoli — Comune di Padova</h1>
-      <p>Iniziativa attiva per ora solo nel Comune di Padova. Tocca un tavolo sulla mappa e compila il modulo per segnalarne stato e manutenzione.</p>
+      <p>Tocca un tavolo sulla mappa e compila il modulo per segnalarne stato e manutenzione.</p>
     `;
     L.DomEvent.disableClickPropagation(div);
     return div;
