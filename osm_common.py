@@ -4,7 +4,12 @@ import time
 
 import requests
 
-OVERPASS_URL = "https://overpass-api.de/api/interpreter"
+# Server Overpass pubblici, in ordine di preferenza: se il primo non
+# risponde si passa subito al successivo.
+OVERPASS_URLS = [
+    "https://overpass-api.de/api/interpreter",
+    "https://overpass.private.coffee/api/interpreter",
+]
 
 # Relation OSM 365331 = "Italia" (admin_level=2), risolta via Nominatim.
 # Vedi il commento analogo in generate_geojson.py sul perche' si usa
@@ -59,25 +64,33 @@ def fetch_overpass_json(query, timeout=90, max_attempts=MAX_ATTEMPTS, retry_dela
     che gira raramente e puo' permettersi attese lunghe)."""
     last_error = None
     for attempt in range(max_attempts):
-        try:
-            response = requests.post(
-                OVERPASS_URL, data={"data": query}, headers=HEADERS, timeout=timeout
-            )
-            response.raise_for_status()
-            data = response.json()
-            # Overpass puo' rispondere HTTP 200 con JSON valido ma un
-            # campo "remark" che segnala un errore di runtime (es. la
-            # query e' andata in timeout server-side prima di finire) -
-            # gli elementi restituiti in quel caso sono parziali/vuoti,
-            # non un risultato legittimo. raise_for_status() non lo vede
-            # perche' lo status HTTP e' comunque 200.
-            if "remark" in data:
-                raise RuntimeError(data["remark"])
+        for url in list(OVERPASS_URLS):
+            try:
+                response = requests.post(
+                    url, data={"data": query}, headers=HEADERS, timeout=timeout
+                )
+                response.raise_for_status()
+                data = response.json()
+                # Overpass puo' rispondere HTTP 200 con JSON valido ma un
+                # campo "remark" che segnala un errore di runtime (es. la
+                # query e' andata in timeout server-side prima di finire) -
+                # gli elementi restituiti in quel caso sono parziali/vuoti,
+                # non un risultato legittimo. raise_for_status() non lo vede
+                # perche' lo status HTTP e' comunque 200.
+                if "remark" in data:
+                    raise RuntimeError(data["remark"])
+            except (requests.RequestException, ValueError, RuntimeError) as error:
+                last_error = error
+                print(f"  {url} fallito ({error})")
+                continue
+            # Il server che ha risposto passa in testa, cosi' le query
+            # successive (una per tavolo per l'area verde) non ritentano
+            # ogni volta quello che non funziona.
+            OVERPASS_URLS.remove(url)
+            OVERPASS_URLS.insert(0, url)
             return data
-        except (requests.RequestException, ValueError, RuntimeError) as error:
-            last_error = error
-            if attempt < max_attempts - 1:
-                delay = retry_delays[min(attempt, len(retry_delays) - 1)]
-                print(f"  tentativo {attempt + 1} fallito ({error}), riprovo tra {delay}s...")
-                time.sleep(delay)
+        if attempt < max_attempts - 1:
+            delay = retry_delays[min(attempt, len(retry_delays) - 1)]
+            print(f"  tentativo {attempt + 1} fallito su tutti i server, riprovo tra {delay}s...")
+            time.sleep(delay)
     raise RuntimeError(f"Impossibile scaricare i dati da Overpass: {last_error}")

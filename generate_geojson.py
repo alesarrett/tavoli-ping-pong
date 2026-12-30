@@ -108,6 +108,13 @@ out geom;
 # per ciascuno dei ~600+ tavoli, anche solo per editare un override.
 ELEMENTS_STATE_PATH = "elements_state.json"
 
+# I risultati vengono scritti in "<file>.new" e sostituiscono gli originali
+# solo dopo conferma.
+NEW_SUFFIX = ".new"
+
+# Quota massima di tavoli gia' noti che possono sparire senza --force.
+MAX_MISSING_FRACTION = 0.05
+
 # Base per trasformare i path relativi di overrides.json (campo "images")
 # in URL pubblici raggiungibili da uMap (che non ha accesso al filesystem
 # locale).
@@ -441,12 +448,56 @@ def print_diff_summary(added, removed, modified):
         print(f"  modificati: {', '.join(modified)}")
 
 
+def write_json(path, data):
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=2)
+
+
 def write_output(output_path, features, new_state):
+    """Scrive SEMPRE nei file temporanei (NEW_SUFFIX): quelli veri vengono
+    sostituiti solo da confirm_and_replace()."""
     geojson = {"type": "FeatureCollection", "features": features}
-    with open(output_path, "w", encoding="utf-8") as f:
-        json.dump(geojson, f, ensure_ascii=False, indent=2)
-    with open(ELEMENTS_STATE_PATH, "w", encoding="utf-8") as f:
-        json.dump(new_state, f, ensure_ascii=False, indent=2)
+    write_json(output_path + NEW_SUFFIX, geojson)
+    write_json(ELEMENTS_STATE_PATH + NEW_SUFFIX, new_state)
+
+
+def confirm_and_replace(paths):
+    """Chiede conferma e poi sostituisce ogni file con la sua versione
+    temporanea. Senza risposta esplicita "s" (anche se non c'e' un
+    terminale) non sostituisce nulla."""
+    try:
+        answer = input("Sostituire i file attuali con quelli nuovi? [s/N] ")
+    except (EOFError, KeyboardInterrupt):
+        answer = ""
+    if answer.strip().lower() not in ("s", "si", "sì"):
+        new_files = ", ".join(path + NEW_SUFFIX for path in paths)
+        print(f"\nNessun file sostituito. La versione nuova resta in: {new_files}")
+        return
+    for path in paths:
+        os.replace(path + NEW_SUFFIX, path)
+    print(f"Aggiornati: {', '.join(paths)}")
+
+
+def check_missing_elements(old_state, elements, force):
+    """Ferma il run se sono spariti troppi tavoli gia' noti: quasi sempre
+    e' un risultato parziale di Overpass, anche senza errori segnalati.
+    Conta gli ID spariti, non il totale, cosi' i tavoli nuovi non
+    nascondono le perdite."""
+    if not old_state:
+        return
+    missing = set(old_state) - {str(element["id"]) for element in elements}
+    if len(missing) <= len(old_state) * MAX_MISSING_FRACTION:
+        return
+    message = (
+        f"Spariti {len(missing)} tavoli su {len(old_state)} gia' noti "
+        f"(oltre il {MAX_MISSING_FRACTION:.0%}): probabile risultato parziale di Overpass."
+    )
+    if not force:
+        raise SystemExit(
+            f"{message}\nNessun file modificato. Rilanciare piu' tardi; se il calo "
+            "e' reale, aggiungere --force."
+        )
+    print(f"ATTENZIONE: {message} Proseguo per --force.")
 
 
 def run_overrides_only(output_path):
@@ -484,12 +535,12 @@ def run_overrides_only(output_path):
             properties, images, extra, properties.get("maps_url"), properties.get("osm_url")
         )
 
-    with open(output_path, "w", encoding="utf-8") as f:
-        json.dump(geojson, f, ensure_ascii=False, indent=2)
+    write_json(output_path + NEW_SUFFIX, geojson)
     print(
         f"Modalita' --overrides-only: riapplicati gli override a {len(geojson['features'])} "
-        f"feature in {output_path} (nessuna query a Overpass, 'name' non toccato)."
+        f"feature (nessuna query a Overpass, 'name' non toccato)."
     )
+    confirm_and_replace([output_path])
 
 
 def main():
@@ -502,7 +553,8 @@ def main():
     args = sys.argv[1:]
     skip_green_lookup = "--skip-green-lookup" in args
     overrides_only = "--overrides-only" in args
-    args = [a for a in args if a not in ("--skip-green-lookup", "--overrides-only")]
+    force = "--force" in args
+    args = [a for a in args if a not in ("--skip-green-lookup", "--overrides-only", "--force")]
     output_path = args[0] if args else "tavoli_italia.geojson"
 
     if overrides_only:
@@ -514,18 +566,12 @@ def main():
     boundaries = load_boundaries()
     old_state = load_elements_state()
 
-    # Difesa in profondita' oltre al controllo del campo "remark" in
-    # fetch_overpass_json(): se Overpass torna un risultato molto piu'
-    # piccolo di quello dell'ultima esecuzione riuscita, e' quasi
-    # certamente un errore parziale, non un vero calo di tavoli - non
-    # sovrascrivere l'output/la cache con questo risultato sospetto.
-    if old_state and len(elements) < len(old_state) * 0.5:
-        raise SystemExit(
-            f"Overpass ha restituito solo {len(elements)} elementi, contro i "
-            f"{len(old_state)} dell'ultima esecuzione riuscita: troppo pochi per "
-            "essere un risultato legittimo (probabile errore/timeout parziale). "
-            "Nessun file sovrascritto - controllare e rilanciare."
-        )
+    check_missing_elements(old_state, elements, force)
+
+    # Cache delle aree verdi: oltre allo stato confermato, riusa quello
+    # lasciato da un run interrotto o non confermato. Il diff resta
+    # calcolato solo rispetto a old_state.
+    cache = {**old_state, **load_elements_state(ELEMENTS_STATE_PATH + NEW_SUFFIX)}
 
     features = []
     new_state = {}
@@ -543,7 +589,7 @@ def main():
 
         if coordinates:
             area_verde, resolved, was_cache_hit = resolve_area_verde(
-                element_id, lon, lat, old_state, skip_lookup=skip_green_lookup
+                element_id, lon, lat, cache, skip_lookup=skip_green_lookup
             )
         else:
             area_verde, resolved, was_cache_hit = None, True, True
@@ -573,7 +619,8 @@ def main():
 
     print_diff_summary(*diff_elements(old_state, new_state))
     write_output(output_path, features, new_state)
-    print(f"Scritte {len(features)} feature su {len(elements)} elementi in {output_path}")
+    print(f"Pronte {len(features)} feature su {len(elements)} elementi")
+    confirm_and_replace([output_path, ELEMENTS_STATE_PATH])
 
 
 if __name__ == "__main__":
