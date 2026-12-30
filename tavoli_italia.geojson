@@ -1024,17 +1024,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.2280744,
-          45.4787461
+          9.2280851,
+          45.4787509
         ]
       },
       "properties": {
         "id": "5251667771",
         "name": "Milano",
-        "description": "[[https://www.google.com/maps/search/?api=1&query=45.4787461,9.2280744|Apri in Google Maps]]\n[[https://www.openstreetmap.org/node/5251667771|Apri su OpenStreetMap]]",
+        "description": "[[https://www.google.com/maps/search/?api=1&query=45.4787509,9.2280851|Apri in Google Maps]]\n[[https://www.openstreetmap.org/node/5251667771|Apri su OpenStreetMap]]",
         "images": [],
         "extra": {},
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=45.4787461,9.2280744",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=45.4787509,9.2280851",
         "osm_url": "https://www.openstreetmap.org/node/5251667771",
         "comune": "Milano",
         "provincia": "Milano",
@@ -1046,17 +1046,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.2280007,
-          45.4787427
+          9.2280102,
+          45.4787472
         ]
       },
       "properties": {
         "id": "5251667772",
         "name": "Milano",
-        "description": "[[https://www.google.com/maps/search/?api=1&query=45.4787427,9.2280007|Apri in Google Maps]]\n[[https://www.openstreetmap.org/node/5251667772|Apri su OpenStreetMap]]",
+        "description": "[[https://www.google.com/maps/search/?api=1&query=45.4787472,9.2280102|Apri in Google Maps]]\n[[https://www.openstreetmap.org/node/5251667772|Apri su OpenStreetMap]]",
         "images": [],
         "extra": {},
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=45.4787427,9.2280007",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=45.4787472,9.2280102",
         "osm_url": "https://www.openstreetmap.org/node/5251667772",
         "comune": "Milano",
         "provincia": "Milano",
@@ -1847,17 +1847,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.268963,
-          46.5088897
+          11.2689778,
+          46.5088639
         ]
       },
       "properties": {
         "id": "6837411740",
         "name": "Terlan - Terlano",
-        "description": "[[https://www.google.com/maps/search/?api=1&query=46.5088897,11.268963|Apri in Google Maps]]\n[[https://www.openstreetmap.org/node/6837411740|Apri su OpenStreetMap]]",
+        "description": "[[https://www.google.com/maps/search/?api=1&query=46.5088639,11.2689778|Apri in Google Maps]]\n[[https://www.openstreetmap.org/node/6837411740|Apri su OpenStreetMap]]",
         "images": [],
         "extra": {},
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=46.5088897,11.268963",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=46.5088639,11.2689778",
         "osm_url": "https://www.openstreetmap.org/node/6837411740",
         "comune": "Terlan - Terlano",
         "provincia": "Bolzano - Bozen",
@@ -2262,6 +2262,7 @@
         "extra": {},
         "maps_url": "https://www.google.com/maps/search/?api=1&query=45.5117547,10.2217095",
         "osm_url": "https://www.openstreetmap.org/node/7701550150",
+        "access": "sì",
         "comune": "Brescia",
         "provincia": "Brescia",
         "regione": "Lombardia"
@@ -2999,29 +3000,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.8769819,
-          45.8718163
-        ]
-      },
-      "properties": {
-        "id": "8871763297",
-        "name": "Nago-Torbole",
-        "description": "[[https://www.google.com/maps/search/?api=1&query=45.8718163,10.8769819|Apri in Google Maps]]\n[[https://www.openstreetmap.org/node/8871763297|Apri su OpenStreetMap]]",
-        "images": [],
-        "extra": {},
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=45.8718163,10.8769819",
-        "osm_url": "https://www.openstreetmap.org/node/8871763297",
-        "access": "customers",
-        "comune": "Nago-Torbole",
-        "provincia": "Provincia di Trento",
-        "regione": "Trentino-Alto Adige/Südtirol"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           12.3828189,
           46.5780761
         ]
@@ -3683,17 +3661,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.8460165,
-          45.4369698
+          11.8460475,
+          45.4369763
         ]
       },
       "properties": {
         "id": "9799068267",
         "name": "Parco degli Alpini",
-        "description": "- **Materiale**: cemento\n- **Rete**: sì\n- **Materiale rete**: metallo\n[[https://www.google.com/maps/search/?api=1&query=45.4369698,11.8460165|Apri in Google Maps]]\n[[https://www.openstreetmap.org/node/9799068267|Apri su OpenStreetMap]]",
+        "description": "- **Materiale**: cemento\n- **Rete**: sì\n- **Materiale rete**: metallo\n[[https://www.google.com/maps/search/?api=1&query=45.4369763,11.8460475|Apri in Google Maps]]\n[[https://www.openstreetmap.org/node/9799068267|Apri su OpenStreetMap]]",
         "images": [],
         "extra": {},
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=45.4369698,11.8460165",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=45.4369763,11.8460475",
         "osm_url": "https://www.openstreetmap.org/node/9799068267",
         "material": "cemento",
         "net": "sì",
@@ -3709,17 +3687,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.8459331,
-          45.4370735
+          11.8460099,
+          45.4370844
         ]
       },
       "properties": {
         "id": "9799068268",
         "name": "Parco degli Alpini",
-        "description": "- **Materiale**: cemento\n- **Rete**: sì\n- **Materiale rete**: metallo\n[[https://www.google.com/maps/search/?api=1&query=45.4370735,11.8459331|Apri in Google Maps]]\n[[https://www.openstreetmap.org/node/9799068268|Apri su OpenStreetMap]]",
+        "description": "- **Materiale**: cemento\n- **Rete**: sì\n- **Materiale rete**: metallo\n[[https://www.google.com/maps/search/?api=1&query=45.4370844,11.8460099|Apri in Google Maps]]\n[[https://www.openstreetmap.org/node/9799068268|Apri su OpenStreetMap]]",
         "images": [],
         "extra": {},
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=45.4370735,11.8459331",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=45.4370844,11.8460099",
         "osm_url": "https://www.openstreetmap.org/node/9799068268",
         "material": "cemento",
         "net": "sì",
@@ -5928,17 +5906,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.6807634,
-          46.0188988
+          8.6807607,
+          46.0188925
         ]
       },
       "properties": {
         "id": "11114324184",
         "name": "Cannero Riviera",
-        "description": "[[https://www.google.com/maps/search/?api=1&query=46.0188988,8.6807634|Apri in Google Maps]]\n[[https://www.openstreetmap.org/node/11114324184|Apri su OpenStreetMap]]",
+        "description": "[[https://www.google.com/maps/search/?api=1&query=46.0188925,8.6807607|Apri in Google Maps]]\n[[https://www.openstreetmap.org/node/11114324184|Apri su OpenStreetMap]]",
         "images": [],
         "extra": {},
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=46.0188988,8.6807634",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=46.0188925,8.6807607",
         "osm_url": "https://www.openstreetmap.org/node/11114324184",
         "comune": "Cannero Riviera",
         "provincia": "Verbano-Cusio-Ossola",
@@ -6667,17 +6645,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.5024979,
-          43.6852667
+          10.5025165,
+          43.6853115
         ]
       },
       "properties": {
         "id": "12032811234",
         "name": "Cascina",
-        "description": "[[https://www.google.com/maps/search/?api=1&query=43.6852667,10.5024979|Apri in Google Maps]]\n[[https://www.openstreetmap.org/node/12032811234|Apri su OpenStreetMap]]",
+        "description": "[[https://www.google.com/maps/search/?api=1&query=43.6853115,10.5025165|Apri in Google Maps]]\n[[https://www.openstreetmap.org/node/12032811234|Apri su OpenStreetMap]]",
         "images": [],
         "extra": {},
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=43.6852667,10.5024979",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=43.6853115,10.5025165",
         "osm_url": "https://www.openstreetmap.org/node/12032811234",
         "access": "sì",
         "comune": "Cascina",
@@ -6690,17 +6668,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.5024579,
-          43.6852054
+          10.5024627,
+          43.6852322
         ]
       },
       "properties": {
         "id": "12032811235",
         "name": "Cascina",
-        "description": "[[https://www.google.com/maps/search/?api=1&query=43.6852054,10.5024579|Apri in Google Maps]]\n[[https://www.openstreetmap.org/node/12032811235|Apri su OpenStreetMap]]",
+        "description": "[[https://www.google.com/maps/search/?api=1&query=43.6852322,10.5024627|Apri in Google Maps]]\n[[https://www.openstreetmap.org/node/12032811235|Apri su OpenStreetMap]]",
         "images": [],
         "extra": {},
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=43.6852054,10.5024579",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=43.6852322,10.5024627",
         "osm_url": "https://www.openstreetmap.org/node/12032811235",
         "access": "sì",
         "comune": "Cascina",
@@ -11783,6 +11761,432 @@
     {
       "type": "Feature",
       "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6324686,
+          46.3105809
+        ]
+      },
+      "properties": {
+        "id": "14206457606",
+        "name": "Predazzo",
+        "description": "[[https://www.google.com/maps/search/?api=1&query=46.3105809,11.6324686|Apri in Google Maps]]\n[[https://www.openstreetmap.org/node/14206457606|Apri su OpenStreetMap]]",
+        "images": [],
+        "extra": {},
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=46.3105809,11.6324686",
+        "osm_url": "https://www.openstreetmap.org/node/14206457606",
+        "comune": "Predazzo",
+        "provincia": "Provincia di Trento",
+        "regione": "Trentino-Alto Adige/Südtirol"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.7531862,
+          42.7246033
+        ]
+      },
+      "properties": {
+        "id": "14209319264",
+        "name": "Spoleto",
+        "description": "[[https://www.google.com/maps/search/?api=1&query=42.7246033,12.7531862|Apri in Google Maps]]\n[[https://www.openstreetmap.org/node/14209319264|Apri su OpenStreetMap]]",
+        "images": [],
+        "extra": {},
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=42.7246033,12.7531862",
+        "osm_url": "https://www.openstreetmap.org/node/14209319264",
+        "access": "sì",
+        "comune": "Spoleto",
+        "provincia": "Perugia",
+        "regione": "Umbria"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.8999964,
+          45.393705
+        ]
+      },
+      "properties": {
+        "id": "14211968565",
+        "name": "Padova",
+        "description": "- **Materiale**: cemento\n- **Rete**: no\n[[https://www.google.com/maps/search/?api=1&query=45.393705,11.8999964|Apri in Google Maps]]\n[[https://www.openstreetmap.org/node/14211968565|Apri su OpenStreetMap]]",
+        "images": [],
+        "extra": {},
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=45.393705,11.8999964",
+        "osm_url": "https://www.openstreetmap.org/node/14211968565",
+        "material": "cemento",
+        "net": "no",
+        "comune": "Padova",
+        "provincia": "Padova",
+        "regione": "Veneto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.7673904,
+          42.8042677
+        ]
+      },
+      "properties": {
+        "id": "14226248306",
+        "name": "Castiglione della Pescaia",
+        "description": "[[https://www.google.com/maps/search/?api=1&query=42.8042677,10.7673904|Apri in Google Maps]]\n[[https://www.openstreetmap.org/node/14226248306|Apri su OpenStreetMap]]",
+        "images": [],
+        "extra": {},
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=42.8042677,10.7673904",
+        "osm_url": "https://www.openstreetmap.org/node/14226248306",
+        "comune": "Castiglione della Pescaia",
+        "provincia": "Grosseto",
+        "regione": "Toscana"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.7492098,
+          43.1763705
+        ]
+      },
+      "properties": {
+        "id": "14240155871",
+        "name": "Fermo",
+        "description": "[[https://www.google.com/maps/search/?api=1&query=43.1763705,13.7492098|Apri in Google Maps]]\n[[https://www.openstreetmap.org/node/14240155871|Apri su OpenStreetMap]]",
+        "images": [],
+        "extra": {},
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=43.1763705,13.7492098",
+        "osm_url": "https://www.openstreetmap.org/node/14240155871",
+        "comune": "Fermo",
+        "provincia": "Fermo",
+        "regione": "Marche"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.3009524,
+          46.331461
+        ]
+      },
+      "properties": {
+        "id": "14248507669",
+        "name": "Montan an der Weinstraße - Montagna sulla Strada del Vino",
+        "description": "[[https://www.google.com/maps/search/?api=1&query=46.331461,11.3009524|Apri in Google Maps]]\n[[https://www.openstreetmap.org/node/14248507669|Apri su OpenStreetMap]]",
+        "images": [],
+        "extra": {},
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=46.331461,11.3009524",
+        "osm_url": "https://www.openstreetmap.org/node/14248507669",
+        "access": "sì",
+        "comune": "Montan an der Weinstraße - Montagna sulla Strada del Vino",
+        "provincia": "Bolzano - Bozen",
+        "regione": "Trentino-Alto Adige/Südtirol"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.2334485,
+          45.4789495
+        ]
+      },
+      "properties": {
+        "id": "14257685211",
+        "name": "Milano",
+        "description": "[[https://www.google.com/maps/search/?api=1&query=45.4789495,9.2334485|Apri in Google Maps]]\n[[https://www.openstreetmap.org/node/14257685211|Apri su OpenStreetMap]]",
+        "images": [],
+        "extra": {},
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=45.4789495,9.2334485",
+        "osm_url": "https://www.openstreetmap.org/node/14257685211",
+        "comune": "Milano",
+        "provincia": "Milano",
+        "regione": "Lombardia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.2177024,
+          45.4369185
+        ]
+      },
+      "properties": {
+        "id": "14290815444",
+        "name": "Milano",
+        "description": "[[https://www.google.com/maps/search/?api=1&query=45.4369185,9.2177024|Apri in Google Maps]]\n[[https://www.openstreetmap.org/node/14290815444|Apri su OpenStreetMap]]",
+        "images": [],
+        "extra": {},
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=45.4369185,9.2177024",
+        "osm_url": "https://www.openstreetmap.org/node/14290815444",
+        "comune": "Milano",
+        "provincia": "Milano",
+        "regione": "Lombardia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.2177219,
+          45.436876
+        ]
+      },
+      "properties": {
+        "id": "14290819852",
+        "name": "Milano",
+        "description": "[[https://www.google.com/maps/search/?api=1&query=45.436876,9.2177219|Apri in Google Maps]]\n[[https://www.openstreetmap.org/node/14290819852|Apri su OpenStreetMap]]",
+        "images": [],
+        "extra": {},
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=45.436876,9.2177219",
+        "osm_url": "https://www.openstreetmap.org/node/14290819852",
+        "comune": "Milano",
+        "provincia": "Milano",
+        "regione": "Lombardia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6807178,
+          46.0189507
+        ]
+      },
+      "properties": {
+        "id": "14293924884",
+        "name": "Cannero Riviera",
+        "description": "[[https://www.google.com/maps/search/?api=1&query=46.0189507,8.6807178|Apri in Google Maps]]\n[[https://www.openstreetmap.org/node/14293924884|Apri su OpenStreetMap]]",
+        "images": [],
+        "extra": {},
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=46.0189507,8.6807178",
+        "osm_url": "https://www.openstreetmap.org/node/14293924884",
+        "comune": "Cannero Riviera",
+        "provincia": "Verbano-Cusio-Ossola",
+        "regione": "Piemonte"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.569776,
+          45.0728045
+        ]
+      },
+      "properties": {
+        "id": "14325203624",
+        "name": "Collegno",
+        "description": "[[https://www.google.com/maps/search/?api=1&query=45.0728045,7.569776|Apri in Google Maps]]\n[[https://www.openstreetmap.org/node/14325203624|Apri su OpenStreetMap]]",
+        "images": [],
+        "extra": {},
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=45.0728045,7.569776",
+        "osm_url": "https://www.openstreetmap.org/node/14325203624",
+        "comune": "Collegno",
+        "provincia": "Torino",
+        "regione": "Piemonte"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.2429909,
+          46.417117
+        ]
+      },
+      "properties": {
+        "id": "14366407595",
+        "name": "Kaltern an der Weinstraße - Caldaro sulla Strada del Vino",
+        "description": "[[https://www.google.com/maps/search/?api=1&query=46.417117,11.2429909|Apri in Google Maps]]\n[[https://www.openstreetmap.org/node/14366407595|Apri su OpenStreetMap]]",
+        "images": [],
+        "extra": {},
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=46.417117,11.2429909",
+        "osm_url": "https://www.openstreetmap.org/node/14366407595",
+        "access": "sì",
+        "comune": "Kaltern an der Weinstraße - Caldaro sulla Strada del Vino",
+        "provincia": "Bolzano - Bozen",
+        "regione": "Trentino-Alto Adige/Südtirol"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.9051156,
+          45.7386974
+        ]
+      },
+      "properties": {
+        "id": "14417024020",
+        "name": "Venegono Inferiore",
+        "description": "[[https://www.google.com/maps/search/?api=1&query=45.7386974,8.9051156|Apri in Google Maps]]\n[[https://www.openstreetmap.org/node/14417024020|Apri su OpenStreetMap]]",
+        "images": [],
+        "extra": {},
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=45.7386974,8.9051156",
+        "osm_url": "https://www.openstreetmap.org/node/14417024020",
+        "comune": "Venegono Inferiore",
+        "provincia": "Varese",
+        "regione": "Lombardia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.9050878,
+          45.7387269
+        ]
+      },
+      "properties": {
+        "id": "14417024021",
+        "name": "Venegono Inferiore",
+        "description": "[[https://www.google.com/maps/search/?api=1&query=45.7387269,8.9050878|Apri in Google Maps]]\n[[https://www.openstreetmap.org/node/14417024021|Apri su OpenStreetMap]]",
+        "images": [],
+        "extra": {},
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=45.7387269,8.9050878",
+        "osm_url": "https://www.openstreetmap.org/node/14417024021",
+        "comune": "Venegono Inferiore",
+        "provincia": "Varese",
+        "regione": "Lombardia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.3470871,
+          44.5022775
+        ]
+      },
+      "properties": {
+        "id": "14429564812",
+        "name": "Bologna",
+        "description": "[[https://www.google.com/maps/search/?api=1&query=44.5022775,11.3470871|Apri in Google Maps]]\n[[https://www.openstreetmap.org/node/14429564812|Apri su OpenStreetMap]]",
+        "images": [],
+        "extra": {},
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=44.5022775,11.3470871",
+        "osm_url": "https://www.openstreetmap.org/node/14429564812",
+        "comune": "Bologna",
+        "provincia": "Bologna",
+        "regione": "Emilia-Romagna"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.3470189,
+          44.5022913
+        ]
+      },
+      "properties": {
+        "id": "14429632350",
+        "name": "Bologna",
+        "description": "[[https://www.google.com/maps/search/?api=1&query=44.5022913,11.3470189|Apri in Google Maps]]\n[[https://www.openstreetmap.org/node/14429632350|Apri su OpenStreetMap]]",
+        "images": [],
+        "extra": {},
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=44.5022913,11.3470189",
+        "osm_url": "https://www.openstreetmap.org/node/14429632350",
+        "comune": "Bologna",
+        "provincia": "Bologna",
+        "regione": "Emilia-Romagna"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.909928,
+          44.6297189
+        ]
+      },
+      "properties": {
+        "id": "14465396587",
+        "name": "Modena",
+        "description": "[[https://www.google.com/maps/search/?api=1&query=44.6297189,10.909928|Apri in Google Maps]]\n[[https://www.openstreetmap.org/node/14465396587|Apri su OpenStreetMap]]",
+        "images": [],
+        "extra": {},
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=44.6297189,10.909928",
+        "osm_url": "https://www.openstreetmap.org/node/14465396587",
+        "access": "sì",
+        "comune": "Modena",
+        "provincia": "Modena",
+        "regione": "Emilia-Romagna"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.2045795,
+          45.5070817
+        ]
+      },
+      "properties": {
+        "id": "14510793376",
+        "name": "Milano",
+        "description": "[[https://www.google.com/maps/search/?api=1&query=45.5070817,9.2045795|Apri in Google Maps]]\n[[https://www.openstreetmap.org/node/14510793376|Apri su OpenStreetMap]]",
+        "images": [],
+        "extra": {},
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=45.5070817,9.2045795",
+        "osm_url": "https://www.openstreetmap.org/node/14510793376",
+        "access": "sì",
+        "comune": "Milano",
+        "provincia": "Milano",
+        "regione": "Lombardia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.2045265,
+          45.5070809
+        ]
+      },
+      "properties": {
+        "id": "14510793377",
+        "name": "Milano",
+        "description": "[[https://www.google.com/maps/search/?api=1&query=45.5070809,9.2045265|Apri in Google Maps]]\n[[https://www.openstreetmap.org/node/14510793377|Apri su OpenStreetMap]]",
+        "images": [],
+        "extra": {},
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=45.5070809,9.2045265",
+        "osm_url": "https://www.openstreetmap.org/node/14510793377",
+        "access": "sì",
+        "comune": "Milano",
+        "provincia": "Milano",
+        "regione": "Lombardia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
         "type": "Polygon",
         "coordinates": [
           [
@@ -14156,6 +14560,53 @@
         "comune": "Milano",
         "provincia": "Milano",
         "regione": "Lombardia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.9851711,
+              41.0399652
+            ],
+            [
+              16.9847545,
+              41.0399662
+            ],
+            [
+              16.9847538,
+              41.0397916
+            ],
+            [
+              16.9847876,
+              41.0397988
+            ],
+            [
+              16.9851704,
+              41.0397978
+            ],
+            [
+              16.9851711,
+              41.0399652
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "1053994196",
+        "name": "Area Ping Pong Via Lenoci 14",
+        "description": "[[https://www.google.com/maps/search/?api=1&query=41.0399652,16.9851711|Apri in Google Maps]]\n[[https://www.openstreetmap.org/way/1053994196|Apri su OpenStreetMap]]",
+        "images": [],
+        "extra": {},
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=41.0399652,16.9851711",
+        "osm_url": "https://www.openstreetmap.org/way/1053994196",
+        "access": "permit",
+        "comune": "Noicattaro",
+        "provincia": "Bari",
+        "regione": "Puglia"
       }
     },
     {
@@ -16762,6 +17213,49 @@
         "comune": "Parma",
         "provincia": "Parma",
         "regione": "Emilia-Romagna"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              12.323667,
+              45.4432227
+            ],
+            [
+              12.3236831,
+              45.4432313
+            ],
+            [
+              12.3237004,
+              45.4432173
+            ],
+            [
+              12.3236848,
+              45.4432081
+            ],
+            [
+              12.323667,
+              45.4432227
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "1583736947",
+        "name": "Venezia",
+        "description": "[[https://www.google.com/maps/search/?api=1&query=45.4432227,12.323667|Apri in Google Maps]]\n[[https://www.openstreetmap.org/way/1583736947|Apri su OpenStreetMap]]",
+        "images": [],
+        "extra": {},
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=45.4432227,12.323667",
+        "osm_url": "https://www.openstreetmap.org/way/1583736947",
+        "access": "sì",
+        "comune": "Venezia",
+        "provincia": "Venezia",
+        "regione": "Veneto"
       }
     }
   ]

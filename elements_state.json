@@ -322,18 +322,18 @@
     "area_verde_resolved": true
   },
   "5251667771": {
-    "version": 3,
-    "lon": 9.2280744,
-    "lat": 45.4787461,
+    "version": 4,
+    "lon": 9.2280851,
+    "lat": 45.4787509,
     "area_verde": null,
-    "area_verde_resolved": true
+    "area_verde_resolved": false
   },
   "5251667772": {
-    "version": 3,
-    "lon": 9.2280007,
-    "lat": 45.4787427,
+    "version": 4,
+    "lon": 9.2280102,
+    "lat": 45.4787472,
     "area_verde": null,
-    "area_verde_resolved": true
+    "area_verde_resolved": false
   },
   "5491712414": {
     "version": 4,
@@ -581,11 +581,11 @@
     "area_verde_resolved": true
   },
   "6837411740": {
-    "version": 2,
-    "lon": 11.268963,
-    "lat": 46.5088897,
+    "version": 3,
+    "lon": 11.2689778,
+    "lat": 46.5088639,
     "area_verde": null,
-    "area_verde_resolved": true
+    "area_verde_resolved": false
   },
   "6872107934": {
     "version": 3,
@@ -602,7 +602,7 @@
     "area_verde_resolved": true
   },
   "7007648417": {
-    "version": 1,
+    "version": 2,
     "lon": 7.6583605,
     "lat": 45.065549,
     "area_verde": null,
@@ -637,7 +637,7 @@
     "area_verde_resolved": true
   },
   "7099578387": {
-    "version": 2,
+    "version": 3,
     "lon": 11.3489038,
     "lat": 46.5039563,
     "area_verde": null,
@@ -707,7 +707,7 @@
     "area_verde_resolved": true
   },
   "7701550150": {
-    "version": 1,
+    "version": 2,
     "lon": 10.2217095,
     "lat": 45.5117547,
     "area_verde": null,
@@ -937,13 +937,6 @@
     "area_verde": null,
     "area_verde_resolved": true
   },
-  "8871763297": {
-    "version": 1,
-    "lon": 10.8769819,
-    "lat": 45.8718163,
-    "area_verde": null,
-    "area_verde_resolved": true
-  },
   "8915909401": {
     "version": 1,
     "lon": 12.3828189,
@@ -1078,14 +1071,14 @@
     "area_verde_resolved": true
   },
   "9421578202": {
-    "version": 1,
+    "version": 2,
     "lon": 11.3497151,
     "lat": 46.5051851,
     "area_verde": null,
     "area_verde_resolved": true
   },
   "9421578203": {
-    "version": 1,
+    "version": 2,
     "lon": 11.3497367,
     "lat": 46.5052785,
     "area_verde": null,
@@ -1148,18 +1141,18 @@
     "area_verde_resolved": true
   },
   "9799068267": {
-    "version": 2,
-    "lon": 11.8460165,
-    "lat": 45.4369698,
-    "area_verde": "Parco degli Alpini",
-    "area_verde_resolved": true
+    "version": 3,
+    "lon": 11.8460475,
+    "lat": 45.4369763,
+    "area_verde": null,
+    "area_verde_resolved": false
   },
   "9799068268": {
-    "version": 2,
-    "lon": 11.8459331,
-    "lat": 45.4370735,
-    "area_verde": "Parco degli Alpini",
-    "area_verde_resolved": true
+    "version": 3,
+    "lon": 11.8460099,
+    "lat": 45.4370844,
+    "area_verde": null,
+    "area_verde_resolved": false
   },
   "9799068269": {
     "version": 2,
@@ -1834,11 +1827,11 @@
     "area_verde_resolved": true
   },
   "11114324184": {
-    "version": 1,
-    "lon": 8.6807634,
-    "lat": 46.0188988,
+    "version": 3,
+    "lon": 8.6807607,
+    "lat": 46.0188925,
     "area_verde": null,
-    "area_verde_resolved": true
+    "area_verde_resolved": false
   },
   "11134415767": {
     "version": 1,
@@ -2065,18 +2058,18 @@
     "area_verde_resolved": true
   },
   "12032811234": {
-    "version": 1,
-    "lon": 10.5024979,
-    "lat": 43.6852667,
+    "version": 2,
+    "lon": 10.5025165,
+    "lat": 43.6853115,
     "area_verde": null,
-    "area_verde_resolved": true
+    "area_verde_resolved": false
   },
   "12032811235": {
-    "version": 1,
-    "lon": 10.5024579,
-    "lat": 43.6852054,
+    "version": 2,
+    "lon": 10.5024627,
+    "lat": 43.6852322,
     "area_verde": null,
-    "area_verde_resolved": true
+    "area_verde_resolved": false
   },
   "12043719533": {
     "version": 1,
@@ -2226,7 +2219,7 @@
     "area_verde_resolved": true
   },
   "12162326926": {
-    "version": 1,
+    "version": 2,
     "lon": 13.0764705,
     "lat": 45.6975571,
     "area_verde": null,
@@ -3632,6 +3625,139 @@
     "area_verde": null,
     "area_verde_resolved": false
   },
+  "14206457606": {
+    "version": 1,
+    "lon": 11.6324686,
+    "lat": 46.3105809,
+    "area_verde": null,
+    "area_verde_resolved": false
+  },
+  "14209319264": {
+    "version": 1,
+    "lon": 12.7531862,
+    "lat": 42.7246033,
+    "area_verde": null,
+    "area_verde_resolved": false
+  },
+  "14211968565": {
+    "version": 1,
+    "lon": 11.8999964,
+    "lat": 45.393705,
+    "area_verde": null,
+    "area_verde_resolved": false
+  },
+  "14226248306": {
+    "version": 1,
+    "lon": 10.7673904,
+    "lat": 42.8042677,
+    "area_verde": null,
+    "area_verde_resolved": false
+  },
+  "14240155871": {
+    "version": 1,
+    "lon": 13.7492098,
+    "lat": 43.1763705,
+    "area_verde": null,
+    "area_verde_resolved": false
+  },
+  "14248507669": {
+    "version": 1,
+    "lon": 11.3009524,
+    "lat": 46.331461,
+    "area_verde": null,
+    "area_verde_resolved": false
+  },
+  "14257685211": {
+    "version": 2,
+    "lon": 9.2334485,
+    "lat": 45.4789495,
+    "area_verde": null,
+    "area_verde_resolved": false
+  },
+  "14290815444": {
+    "version": 1,
+    "lon": 9.2177024,
+    "lat": 45.4369185,
+    "area_verde": null,
+    "area_verde_resolved": false
+  },
+  "14290819852": {
+    "version": 1,
+    "lon": 9.2177219,
+    "lat": 45.436876,
+    "area_verde": null,
+    "area_verde_resolved": false
+  },
+  "14293924884": {
+    "version": 1,
+    "lon": 8.6807178,
+    "lat": 46.0189507,
+    "area_verde": null,
+    "area_verde_resolved": false
+  },
+  "14325203624": {
+    "version": 1,
+    "lon": 7.569776,
+    "lat": 45.0728045,
+    "area_verde": null,
+    "area_verde_resolved": false
+  },
+  "14366407595": {
+    "version": 1,
+    "lon": 11.2429909,
+    "lat": 46.417117,
+    "area_verde": null,
+    "area_verde_resolved": false
+  },
+  "14417024020": {
+    "version": 1,
+    "lon": 8.9051156,
+    "lat": 45.7386974,
+    "area_verde": null,
+    "area_verde_resolved": false
+  },
+  "14417024021": {
+    "version": 1,
+    "lon": 8.9050878,
+    "lat": 45.7387269,
+    "area_verde": null,
+    "area_verde_resolved": false
+  },
+  "14429564812": {
+    "version": 1,
+    "lon": 11.3470871,
+    "lat": 44.5022775,
+    "area_verde": null,
+    "area_verde_resolved": false
+  },
+  "14429632350": {
+    "version": 1,
+    "lon": 11.3470189,
+    "lat": 44.5022913,
+    "area_verde": null,
+    "area_verde_resolved": false
+  },
+  "14465396587": {
+    "version": 2,
+    "lon": 10.909928,
+    "lat": 44.6297189,
+    "area_verde": null,
+    "area_verde_resolved": false
+  },
+  "14510793376": {
+    "version": 1,
+    "lon": 9.2045795,
+    "lat": 45.5070817,
+    "area_verde": null,
+    "area_verde_resolved": false
+  },
+  "14510793377": {
+    "version": 1,
+    "lon": 9.2045265,
+    "lat": 45.5070809,
+    "area_verde": null,
+    "area_verde_resolved": false
+  },
   "40742767": {
     "version": 3,
     "lon": 11.6644077,
@@ -4024,6 +4150,13 @@
     "area_verde": null,
     "area_verde_resolved": false
   },
+  "1053994196": {
+    "version": 4,
+    "lon": 16.9851711,
+    "lat": 41.0399652,
+    "area_verde": null,
+    "area_verde_resolved": false
+  },
   "1056649912": {
     "version": 4,
     "lon": 11.1909239,
@@ -4074,7 +4207,7 @@
     "area_verde_resolved": false
   },
   "1118838631": {
-    "version": 1,
+    "version": 2,
     "lon": 10.7229728,
     "lat": 45.4807049,
     "area_verde": null,
@@ -4109,7 +4242,7 @@
     "area_verde_resolved": false
   },
   "1131967926": {
-    "version": 1,
+    "version": 2,
     "lon": 10.3310351,
     "lat": 43.5481086,
     "area_verde": null,
@@ -4448,6 +4581,13 @@
     "version": 1,
     "lon": 10.3369338,
     "lat": 44.8113331,
+    "area_verde": null,
+    "area_verde_resolved": false
+  },
+  "1583736947": {
+    "version": 1,
+    "lon": 12.323667,
+    "lat": 45.4432227,
     "area_verde": null,
     "area_verde_resolved": false
   }
