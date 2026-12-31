@@ -66,8 +66,8 @@ const InfoBanner = L.Control.extend({
   onAdd() {
     const div = L.DomUtil.create("div", "tt-padova-banner");
     div.innerHTML = `
-      <h1>\u{1F3D3} Censimento tavoli — Comune di Padova</h1>
-      <p>Tocca un tavolo sulla mappa e compila il modulo per segnalarne stato e manutenzione.</p>
+      <h1>\u{1F3D3} Censimento dei tavoli da ping-pong e dello sport nei parchi di Padova</h1>
+      <p>Tocca un tavolo sulla mappa e scegli "Compila il censimento": bastano circa tre minuti.</p>
     `;
     L.DomEvent.disableClickPropagation(div);
     return div;
