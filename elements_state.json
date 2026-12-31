@@ -326,14 +326,14 @@
     "lon": 9.2280851,
     "lat": 45.4787509,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "5251667772": {
     "version": 4,
     "lon": 9.2280102,
     "lat": 45.4787472,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "5491712414": {
     "version": 4,
@@ -585,7 +585,7 @@
     "lon": 11.2689778,
     "lat": 46.5088639,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "6872107934": {
     "version": 3,
@@ -1144,15 +1144,15 @@
     "version": 3,
     "lon": 11.8460475,
     "lat": 45.4369763,
-    "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde": "Parco degli Alpini",
+    "area_verde_resolved": true
   },
   "9799068268": {
     "version": 3,
     "lon": 11.8460099,
     "lat": 45.4370844,
-    "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde": "Parco degli Alpini",
+    "area_verde_resolved": true
   },
   "9799068269": {
     "version": 2,
@@ -1831,7 +1831,7 @@
     "lon": 8.6807607,
     "lat": 46.0188925,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "11134415767": {
     "version": 1,
@@ -2062,14 +2062,14 @@
     "lon": 10.5025165,
     "lat": 43.6853115,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "12032811235": {
     "version": 2,
     "lon": 10.5024627,
     "lat": 43.6852322,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "12043719533": {
     "version": 1,
@@ -3525,7 +3525,7 @@
     "lon": 12.1105763,
     "lat": 45.4873237,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "14157682276": {
     "version": 1,
@@ -3588,175 +3588,175 @@
     "lon": 11.7268566,
     "lat": 44.364169,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "14185345375": {
     "version": 1,
     "lon": 11.9494118,
     "lat": 45.5989732,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "14191030919": {
     "version": 1,
     "lon": 10.7209544,
     "lat": 45.4696346,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "14195600068": {
     "version": 1,
     "lon": 11.3081797,
     "lat": 45.1875993,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "14202988050": {
     "version": 1,
     "lon": 12.4838939,
     "lat": 45.7865708,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "14202990463": {
     "version": 1,
     "lon": 12.0062258,
     "lat": 45.3478832,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "14206457606": {
     "version": 1,
     "lon": 11.6324686,
     "lat": 46.3105809,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "14209319264": {
     "version": 1,
     "lon": 12.7531862,
     "lat": 42.7246033,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "14211968565": {
     "version": 1,
     "lon": 11.8999964,
     "lat": 45.393705,
-    "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde": "Parco Iris",
+    "area_verde_resolved": true
   },
   "14226248306": {
     "version": 1,
     "lon": 10.7673904,
     "lat": 42.8042677,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "14240155871": {
     "version": 1,
     "lon": 13.7492098,
     "lat": 43.1763705,
-    "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde": "Parco Urbano Madre Speranza di Gesù",
+    "area_verde_resolved": true
   },
   "14248507669": {
     "version": 1,
     "lon": 11.3009524,
     "lat": 46.331461,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "14257685211": {
     "version": 2,
     "lon": 9.2334485,
     "lat": 45.4789495,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "14290815444": {
     "version": 1,
     "lon": 9.2177024,
     "lat": 45.4369185,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "14290819852": {
     "version": 1,
     "lon": 9.2177219,
     "lat": 45.436876,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "14293924884": {
     "version": 1,
     "lon": 8.6807178,
     "lat": 46.0189507,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "14325203624": {
     "version": 1,
     "lon": 7.569776,
     "lat": 45.0728045,
-    "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde": "Giardino dell'amicizia Collegno - Neubrandenburg",
+    "area_verde_resolved": true
   },
   "14366407595": {
     "version": 1,
     "lon": 11.2429909,
     "lat": 46.417117,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "14417024020": {
     "version": 1,
     "lon": 8.9051156,
     "lat": 45.7386974,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "14417024021": {
     "version": 1,
     "lon": 8.9050878,
     "lat": 45.7387269,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "14429564812": {
     "version": 1,
     "lon": 11.3470871,
     "lat": 44.5022775,
-    "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde": "Parco della Montagnola",
+    "area_verde_resolved": true
   },
   "14429632350": {
     "version": 1,
     "lon": 11.3470189,
     "lat": 44.5022913,
-    "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde": "Parco della Montagnola",
+    "area_verde_resolved": true
   },
   "14465396587": {
     "version": 2,
     "lon": 10.909928,
     "lat": 44.6297189,
-    "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde": "Parco Giovanni Amendola",
+    "area_verde_resolved": true
   },
   "14510793376": {
     "version": 1,
     "lon": 9.2045795,
     "lat": 45.5070817,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "14510793377": {
     "version": 1,
     "lon": 9.2045265,
     "lat": 45.5070809,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "40742767": {
     "version": 3,
@@ -3909,666 +3909,666 @@
     "version": 2,
     "lon": 11.2033009,
     "lat": 46.7441139,
-    "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde": "Sonnenalm",
+    "area_verde_resolved": true
   },
   "419885620": {
     "version": 1,
     "lon": 8.9978921,
     "lat": 45.47507,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "422424040": {
     "version": 1,
     "lon": 10.2196326,
     "lat": 45.5722251,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "446704885": {
     "version": 1,
     "lon": 10.1708329,
     "lat": 45.5832778,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "463464624": {
     "version": 1,
     "lon": 11.0336037,
     "lat": 45.8773729,
-    "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde": "Giardino Istria (ex parco Ferrari)",
+    "area_verde_resolved": true
   },
   "469413371": {
     "version": 3,
     "lon": 10.2879383,
     "lat": 45.9337532,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "489018972": {
     "version": 1,
     "lon": 12.5619203,
     "lat": 46.0484721,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "504455962": {
     "version": 2,
     "lon": 9.2438396,
     "lat": 45.4361494,
-    "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde": "Parco Trapezio",
+    "area_verde_resolved": true
   },
   "521740551": {
     "version": 1,
     "lon": 11.6366877,
     "lat": 42.9358212,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "529974583": {
     "version": 1,
     "lon": 12.5240955,
     "lat": 44.0981948,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "540205856": {
     "version": 3,
     "lon": 10.2090384,
     "lat": 45.5270546,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "544485758": {
     "version": 2,
     "lon": 13.2515327,
     "lat": 43.5252138,
-    "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde": "Campo Boario",
+    "area_verde_resolved": true
   },
   "560546890": {
     "version": 1,
     "lon": 9.0204858,
     "lat": 45.5356819,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "593822749": {
     "version": 2,
     "lon": 11.0873882,
     "lat": 44.3876212,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "622817811": {
     "version": 3,
     "lon": 15.8857203,
     "lat": 38.6720506,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "677306358": {
     "version": 2,
     "lon": 13.8246442,
     "lat": 45.6171289,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "694456246": {
     "version": 1,
     "lon": 9.6640755,
     "lat": 45.716489,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "706503612": {
     "version": 2,
     "lon": 11.1186858,
     "lat": 46.0901568,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "719050740": {
     "version": 1,
     "lon": 7.6679039,
     "lat": 43.8673575,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "720889945": {
     "version": 3,
     "lon": 10.7352975,
     "lat": 45.4914933,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "791490290": {
     "version": 1,
     "lon": 10.7696061,
     "lat": 45.26394,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "845489409": {
     "version": 3,
     "lon": 9.2725207,
     "lat": 45.4879791,
-    "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde": "Parco Cava Centroparco",
+    "area_verde_resolved": true
   },
   "845630000": {
     "version": 1,
     "lon": 9.0505317,
     "lat": 45.5217065,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "898554550": {
     "version": 1,
     "lon": 7.5405143,
     "lat": 45.0683859,
-    "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde": "Don Puglisi",
+    "area_verde_resolved": true
   },
   "925353900": {
     "version": 1,
     "lon": 11.3057459,
     "lat": 46.4135567,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "952279625": {
     "version": 1,
     "lon": 11.1461123,
     "lat": 46.6803942,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "952279626": {
     "version": 1,
     "lon": 11.1461575,
     "lat": 46.68046,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "960202951": {
     "version": 2,
     "lon": 7.7105256,
     "lat": 45.0768142,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "965338721": {
     "version": 3,
     "lon": 9.1933867,
     "lat": 45.4480633,
-    "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde": "Parco Alessandrina Ravizza",
+    "area_verde_resolved": true
   },
   "965338722": {
     "version": 3,
     "lon": 9.1935416,
     "lat": 45.4479742,
-    "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde": "Parco Alessandrina Ravizza",
+    "area_verde_resolved": true
   },
   "975284006": {
     "version": 1,
     "lon": 12.4336712,
     "lat": 45.6557209,
-    "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde": "Parco Comunale di Monastier",
+    "area_verde_resolved": true
   },
   "975284007": {
     "version": 1,
     "lon": 12.4337024,
     "lat": 45.6557538,
-    "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde": "Parco Comunale di Monastier",
+    "area_verde_resolved": true
   },
   "978759635": {
     "version": 1,
     "lon": 12.5239232,
     "lat": 41.8671869,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "993214516": {
     "version": 2,
     "lon": 9.2170379,
     "lat": 45.49505,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "993214517": {
     "version": 2,
     "lon": 9.2170532,
     "lat": 45.4950279,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "1053994196": {
     "version": 4,
     "lon": 16.9851711,
     "lat": 41.0399652,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "1056649912": {
     "version": 4,
     "lon": 11.1909239,
     "lat": 43.7770351,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "1058456079": {
     "version": 1,
     "lon": 7.6521032,
     "lat": 45.0604555,
-    "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde": "Giardino San Paolo",
+    "area_verde_resolved": true
   },
   "1076832594": {
     "version": 1,
     "lon": 10.860017,
     "lat": 45.8858642,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "1079864348": {
     "version": 1,
     "lon": 12.276596,
     "lat": 44.5596772,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "1081367748": {
     "version": 1,
     "lon": 13.4531364,
     "lat": 45.6951364,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "1108404120": {
     "version": 1,
     "lon": 11.2521592,
     "lat": 46.4446056,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "1108404121": {
     "version": 1,
     "lon": 11.2539102,
     "lat": 46.4447911,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "1118838631": {
     "version": 2,
     "lon": 10.7229728,
     "lat": 45.4807049,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "1125947902": {
     "version": 2,
     "lon": 9.0707699,
     "lat": 45.5304898,
-    "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde": "Parco Togliatti",
+    "area_verde_resolved": true
   },
   "1126662765": {
     "version": 1,
     "lon": 11.1165971,
     "lat": 46.0968476,
-    "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde": "Parco di Melta",
+    "area_verde_resolved": true
   },
   "1126663813": {
     "version": 1,
     "lon": 11.1164041,
     "lat": 46.1004633,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "1126663817": {
     "version": 1,
     "lon": 11.1163021,
     "lat": 46.103188,
-    "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde": "Giardino Itea",
+    "area_verde_resolved": true
   },
   "1131967926": {
     "version": 2,
     "lon": 10.3310351,
     "lat": 43.5481086,
-    "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde": "Parco Galliano Masini",
+    "area_verde_resolved": true
   },
   "1131974393": {
     "version": 1,
     "lon": 10.3219649,
     "lat": 43.5517189,
-    "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde": "Parco Sandro Pertini \"Parterre\"",
+    "area_verde_resolved": true
   },
   "1132050146": {
     "version": 1,
     "lon": 10.3286126,
     "lat": 43.5248653,
-    "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde": "Parco Luciana Cappanera",
+    "area_verde_resolved": true
   },
   "1135281752": {
     "version": 2,
     "lon": 7.6473526,
     "lat": 45.0534579,
-    "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde": "Parco Pietro Paolo Mennea",
+    "area_verde_resolved": true
   },
   "1135749806": {
     "version": 1,
     "lon": 11.1164319,
     "lat": 46.0968445,
-    "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde": "Parco di Melta",
+    "area_verde_resolved": true
   },
   "1135899196": {
     "version": 1,
     "lon": 10.3219973,
     "lat": 43.5517062,
-    "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde": "Parco Sandro Pertini \"Parterre\"",
+    "area_verde_resolved": true
   },
   "1150922882": {
     "version": 1,
     "lon": 9.1528924,
     "lat": 45.3576115,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "1195880506": {
     "version": 1,
     "lon": 11.8205495,
     "lat": 43.0389841,
-    "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde": "Parco Fucoli",
+    "area_verde_resolved": true
   },
   "1195880507": {
     "version": 1,
     "lon": 11.8205235,
     "lat": 43.0389543,
-    "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde": "Parco Fucoli",
+    "area_verde_resolved": true
   },
   "1203119869": {
     "version": 1,
     "lon": 10.7903766,
     "lat": 45.1478761,
-    "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde": "ParcoTe",
+    "area_verde_resolved": true
   },
   "1203119870": {
     "version": 1,
     "lon": 10.790439,
     "lat": 45.1478574,
-    "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde": "ParcoTe",
+    "area_verde_resolved": true
   },
   "1210270855": {
     "version": 1,
     "lon": 11.1017589,
     "lat": 46.0818539,
-    "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde": "Giardino La Vela Centro civico,",
+    "area_verde_resolved": true
   },
   "1216355924": {
     "version": 1,
     "lon": 10.3147023,
     "lat": 43.5364672,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "1216355925": {
     "version": 1,
     "lon": 10.3146749,
     "lat": 43.5364525,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "1262944494": {
     "version": 2,
     "lon": 11.1461282,
     "lat": 46.6643546,
-    "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde": "Zuegg-Park - Parco Zuegg",
+    "area_verde_resolved": true
   },
   "1273388526": {
     "version": 4,
     "lon": 12.176413,
     "lat": 46.7376961,
-    "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde": "Kurpark",
+    "area_verde_resolved": true
   },
   "1276738762": {
     "version": 1,
     "lon": 10.6762078,
     "lat": 45.4439089,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "1296102369": {
     "version": 1,
     "lon": 8.2814542,
     "lat": 44.1500987,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "1307779248": {
     "version": 3,
     "lon": 10.9211674,
     "lat": 43.9298161,
-    "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde": "Piazza della Resistenza",
+    "area_verde_resolved": true
   },
   "1308771077": {
     "version": 1,
     "lon": 10.5534599,
     "lat": 45.5298349,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "1309912651": {
     "version": 1,
     "lon": 12.5539972,
     "lat": 41.8948968,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "1311101060": {
     "version": 1,
     "lon": 10.5547762,
     "lat": 45.5341927,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "1315551316": {
     "version": 1,
     "lon": 7.6757768,
     "lat": 45.0780256,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "1315551317": {
     "version": 1,
     "lon": 7.675705,
     "lat": 45.0779344,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "1339606475": {
     "version": 1,
     "lon": 9.3426623,
     "lat": 45.4344865,
-    "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde": "Parco delle Costellazioni",
+    "area_verde_resolved": true
   },
   "1339606476": {
     "version": 1,
     "lon": 9.342825,
     "lat": 45.4341945,
-    "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde": "Parco delle Costellazioni",
+    "area_verde_resolved": true
   },
   "1339606477": {
     "version": 2,
     "lon": 9.3426585,
     "lat": 45.4344271,
-    "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde": "Parco delle Costellazioni",
+    "area_verde_resolved": true
   },
   "1339606478": {
     "version": 2,
     "lon": 9.3427809,
     "lat": 45.4342228,
-    "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde": "Parco delle Costellazioni",
+    "area_verde_resolved": true
   },
   "1344894271": {
     "version": 2,
     "lon": 12.8204564,
     "lat": 45.5722421,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "1344894272": {
     "version": 2,
     "lon": 12.820459,
     "lat": 45.5722923,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "1344894273": {
     "version": 2,
     "lon": 12.8203868,
     "lat": 45.5722561,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "1359398066": {
     "version": 1,
     "lon": 10.329134,
     "lat": 43.5433049,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "1362317827": {
     "version": 1,
     "lon": 11.1659715,
     "lat": 46.6697913,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "1409253976": {
     "version": 1,
     "lon": 16.153374,
     "lat": 41.9002849,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "1413965489": {
     "version": 1,
     "lon": 12.2913652,
     "lat": 44.4536827,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "1415862247": {
     "version": 1,
     "lon": 11.1373209,
     "lat": 45.4400353,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "1434211156": {
     "version": 4,
     "lon": 9.3231846,
     "lat": 45.5229947,
-    "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde": "Parco Vanoli Omaggio",
+    "area_verde_resolved": true
   },
   "1484160682": {
     "version": 1,
     "lon": 11.4169542,
     "lat": 45.6543246,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "1491996118": {
     "version": 1,
     "lon": 10.4868139,
     "lat": 43.3041799,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "1491996119": {
     "version": 1,
     "lon": 10.4868463,
     "lat": 43.3041209,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "1516150011": {
     "version": 1,
     "lon": 10.781745,
     "lat": 45.1725333,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "1516150012": {
     "version": 1,
     "lon": 10.7816374,
     "lat": 45.1725077,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "1516150013": {
     "version": 1,
     "lon": 10.781628,
     "lat": 45.1724419,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "1516150014": {
     "version": 1,
     "lon": 10.7816635,
     "lat": 45.1723677,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "1525332918": {
     "version": 1,
     "lon": 7.5374042,
     "lat": 45.0685568,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "1533816178": {
     "version": 1,
     "lon": 13.7625803,
     "lat": 45.669845,
-    "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde": "Giardino di Villa Cosulich",
+    "area_verde_resolved": true
   },
   "1540770587": {
     "version": 1,
     "lon": 10.596738,
     "lat": 43.3558655,
     "area_verde": null,
-    "area_verde_resolved": false
+    "area_verde_resolved": true
   },
   "1550618905": {
     "version": 1,
